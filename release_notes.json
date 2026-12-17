@@ -1,74 +1,74 @@
 {
-  "versionCode": 66,
-  "versionName": "2.2.6",
+  "versionCode": 67,
+  "versionName": "2.2.7",
   "notes": {
     "tr": [
-      "İftar & Sahur Geri Sayım Modu ve tek dokunuşla Sahur Uyandırma Alarmı eklendi.",
-      "Kur'an için 30 günlük Hatim & Mukabele Takipçisi (Mushaf sayfasına doğrudan geçiş) eklendi.",
-      "Çevrimdışı Zekât (80,18 gr altın nisabı) & Fitre Hesaplayıcı eklendi.",
+      "Kısa Ezan (16 sn Tekbir) ve dinleyerek seçilebilen Ezan Sesi / Makam Seçici (5 makam + Klasik + cihazdan MP3) eklendi.",
+      "Sahur Alarmı Sabah Namazı alarmından tamamen ayrıldı; ayar değişikliklerine anında 'Kaydedildi' onayı eklendi ve kapatma donması giderildi.",
+      "İftar & Sahur Geri Sayım Modu, 30 günlük Hatim & Mukabele Takipçisi ve çevrimdışı Zekât & Fitre Hesaplayıcı eklendi.",
       "GPS konum doğruluğu ve önbellek koruması güçlendirildi (yanlış ilçe / Bilinmeyen Konum düzeltildi).",
       "R8 optimizasyonu ve Android 15+ uçtan uca ekran iyileştirmeleri ile daha hızlı ve hafif performans."
     ],
     "en": [
-      "Added Iftar & Suhoor Countdown Mode and one-tap Suhoor Wake-up Alarm.",
-      "Added 30-day Quran Khatm & Juz Tracker with direct jump to Mushaf pages.",
-      "Added offline Zakat (80.18g gold Nisab) & Fitrah Calculator.",
+      "Added Short Adhan (16s Takbir) and an Adhan Sound & Maqam Picker with live preview (5 maqams + Classic + custom device MP3).",
+      "Separated Suhoor Alarm from Morning Prayer Alarm, added instant 'Saved' feedback, and fixed alarm disable freeze.",
+      "Added Iftar & Suhoor Countdown Mode, 30-day Quran Khatm Tracker, and offline Zakat & Fitrah Calculator.",
       "Hardened GPS accuracy and cache protection (fixed stale city & Unknown Location issues).",
       "Enabled R8 optimization and Android 15+ edge-to-edge improvements for faster, lighter performance."
     ],
     "ar": [
-      "إضافة وضع العد التنازلي للإفطار والسحور ومنبه السحور بلمسة واحدة.",
-      "إضافة متابعة ختم القرآن (30 جزءاً) مع الانتقال المباشر لصفحة المصحف.",
-      "إضافة حاسبة الزكاة (نصاب الذهب) وزكاة الفطر بدون إنترنت.",
+      "إضافة الأذان القصير (16 ثانية) ومُنتقي صوت ومقامات الأذان مع الاستماع المسبق (5 مقامات + كلاسيكي + ملف MP3 من جهازك).",
+      "فصل منبه السحور بالكامل عن منبه صلاة الفجر، وإضافة إشعار فوري عند الحفظ وإصلاح التجمّد عند الإيقاف.",
+      "إضافة وضع العد التنازلي للإفطار والسحور، متابعة ختم القرآن (30 جزءاً) وحاسبة الزكاة والفطرة بدون إنترنت.",
       "تحسين دقة الموقع GPS وحماية الذاكرة المؤقتة لمنع المواقيت الخاطئة.",
       "تفعيل تحسين R8 وتحديثات Android 15+ لأداء أسرع وحجم أخف."
     ],
     "de": [
-      "Iftar- & Sahur-Countdown-Modus sowie Sahur-Wecker mit einem Tipp hinzugefügt.",
-      "30-Tage-Chatm- & Dschuz-Tracker mit direktem Sprung in den Mushaf hinzugefügt.",
-      "Offline-Zakat- (80,18g Gold-Nisab) & Fitr-Rechner hinzugefügt.",
+      "Kurzer Adhan (16 Sek. Takbir) sowie Adhan-Ton- & Maqam-Auswahl mit Vorschau (5 Maqams + Klassisch + eigenes MP3) hinzugefügt.",
+      "Suhoor-Wecker vollständig vom Morgengebet-Wecker getrennt, sofortige 'Gespeichert'-Meldung hinzugefügt und Einfrieren beim Deaktivieren behoben.",
+      "Iftar- & Sahur-Countdown, 30-Tage-Chatm-Tracker und Offline-Zakat- & Fitr-Rechner hinzugefügt.",
       "GPS-Genauigkeit und Cache-Schutz verbessert (veraltete Orte & Unbekannter Ort behoben).",
       "R8-Optimierung und Android 15+ Edge-to-Edge für schnellere, leichtere Leistung."
     ],
     "fr": [
-      "Mode compte à rebours Iftar & Sahour et alarme Sahour en un clic ajoutés.",
-      "Suivi de Khatm (30 Juz) avec accès direct aux pages du Moushaf ajouté.",
-      "Calculateur hors ligne de Zakat (80,18g d'or) et Zakat al-Fitr ajouté.",
+      "Ajout de l'Adhan court (16 s) et du sélecteur de Maqam avec écoute (5 maqams + Classique + MP3 personnalisé).",
+      "Alarme du Sahur entièrement séparée de l'alarme du Fajr, confirmation 'Enregistré' ajoutée et blocage à la désactivation corrigé.",
+      "Mode compte à rebours Iftar & Sahour, suivi de Khatm (30 Juz) et calculateur hors ligne de Zakat & Fitr ajoutés.",
       "Précision GPS et protection du cache renforcées (lieu obsolète/inconnu corrigé).",
       "Optimisation R8 et améliorations Android 15+ pour plus de rapidité et légèreté."
     ],
     "id": [
-      "Mode hitung mundur Iftar & Sahur serta Alarm Sahur sekali ketuk ditambahkan.",
-      "Pelacak Khatam Al-Qur'an 30 Juz dengan lompat langsung ke halaman Mushaf.",
-      "Kalkulator Zakat (nisab emas 80,18 gr) & Zakat Fitrah offline ditambahkan.",
+      "Menambahkan Adzan Singkat (16 dtk) dan Pemilih Suara/Maqam Adzan dengan pratinjau (5 maqam + Klasik + MP3 perangkat).",
+      "Memisahkan Alarm Sahur dari Alarm Subuh, menambahkan konfirmasi 'Disimpan' instan, dan memperbaiki lag saat mematikan alarm.",
+      "Mode hitung mundur Iftar & Sahur, Pelacak Khatam 30 Juz, serta Kalkulator Zakat & Fitrah offline ditambahkan.",
       "Akurasi GPS & perlindungan cache diperkuat (lokasi usang/tidak dikenal diperbaiki).",
       "Optimasi R8 dan peningkatan Android 15+ agar lebih cepat dan ringan."
     ],
     "ru": [
-      "Добавлен режим отсчета Ифтара и Сухура и будильник на сухур в одно касание.",
-      "Добавлен трекер Хатма Корана (30 джузов) с переходом к странице Мусхафа.",
-      "Добавлен офлайн-калькулятор закята (нисаб 80,18 г золота) и фитра.",
+      "Добавлен краткий азан (16 сек) и выбор макама азана с прослушиванием (5 макамов + классический + свой MP3).",
+      "Будильник сухура полностью отделён от утреннего будильника, добавлено уведомление «Сохранено» и исправлено зависание при выключении.",
+      "Добавлены отсчёт Ифтара и Сухура, трекер Хатма (30 джузов) и офлайн-калькулятор закята и фитра.",
       "Усилена точность GPS и защита кэша (исправлены устаревшие/неизвестные города).",
       "Оптимизация R8 и улучшения Android 15+ для более быстрой и легкой работы."
     ],
     "es": [
-      "Modo cuenta regresiva de Iftar y Suhoor y alarma de Suhoor con un toque.",
-      "Seguimiento de Jatm (30 Juz) con salto directo a las páginas del Mushaf.",
-      "Calculadora offline de Zakat (nisab de 80,18g de oro) y Zakat al-Fitr.",
+      "Añadido Adhan corto (16 s) y selector de sonido/maqam del Adhan con vista previa (5 maqams + Clásico + MP3 del dispositivo).",
+      "Alarma de Suhur separada de la alarma de Fajr, confirmación instantánea de guardado y corrección del bloqueo al desactivar.",
+      "Cuenta regresiva de Iftar y Suhur, seguimiento de Jatm (30 Juz) y calculadora offline de Zakat y Fitr.",
       "Precisión GPS y protección de caché mejoradas (ciudades obsoletas corregidas).",
       "Optimización R8 y mejoras de Android 15+ para un rendimiento más rápido y ligero."
     ],
     "ur": [
-      "افطار و سحر کاؤنٹ ڈاؤن موڈ اور ون ٹیپ سحری الارم شامل کر دیا گیا۔",
-      "مصحف کے صفحے پر براہِ راست جانے والا 30 پاروں کا ختمِ قرآن ٹریکر شامل۔",
-      "آف لائن زکوٰۃ (80.18 گرام سونا نصاب) اور فطرانہ کیلکولیٹر شامل۔",
+      "مختصر اذان (16 سیکنڈ) اور لائیو پیش نظارہ کے ساتھ اذان مقام منتخب کنندہ (5 مقامات + کلاسک + فون سے MP3) شامل۔",
+      "سحری کا الارم فجر کے الارم سے مکمل الگ کر دیا گیا، محفوظ ہونے کی فوری اطلاع شامل اور بند کرتے وقت فریز ہونے کا مسئلہ حل۔",
+      "افطار و سحر کاؤنٹ ڈاؤن، 30 پاروں کا ختمِ قرآن ٹریکر اور آف لائن زکوٰۃ و فطرانہ کیلکولیٹر شامل۔",
       "GPS کی درستگی اور کیش پروٹیکشن بہتر بنائی گئی (غلط شہر کا مسئلہ حل)۔",
       "تیز اور ہلکی کارکردگی کے لیے R8 آپٹیمائزیشن اور Android 15+ بہتری۔"
     ],
     "ku": [
-      "Moda Îftar û Paşîvê û Alarma Paşîvê bi yek tikandinê hat zêdekirin.",
-      "Şopandina Xetma Quranê (30 cuz) bi vekirina rasterast a rûpela Mushefê.",
-      "Hesabkerê Zekat (nîsaba 80,18 gr zêr) û Fitreyê bê înternet hat zêdekirin.",
+      "Bangê Kurt (16 çirke) û hilbijêra deng/meqama bangê bi guhdarîkirinê (5 meqam + Klasîk + MP3 ji cîhazê) hat zêdekirin.",
+      "Alarma Paşîvê ji alarma nimêja sibehê bi tevahî hat veqetandin, agahdariya tomarkirinê hat zêdekirin û cemidîn hat çareserkirin.",
+      "Moda Îftar û Paşîvê, şopandina Xetma Quranê (30 cuz) û hesabkerê Zekat û Fitreyê bê înternet hat zêdekirin.",
       "Rastbûna GPS û parastina pêşbîrê hat xurtkirin (pirsgirêka bajarê xelet çareser bû).",
       "R8 optîmîzasyon û başkirinên Android 15+ ji bo xebata bileztir û siviktir."
     ]
